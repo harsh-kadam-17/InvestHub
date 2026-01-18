@@ -1,7 +1,6 @@
 import React from 'react';
-import { motion } from 'motion/react';
-import { useInView } from 'motion/react';
-import { Shield, TrendingUp, Star, ChevronRight, SlidersHorizontal } from 'lucide-react';
+import { motion, useInView } from 'framer-motion';
+import { Shield, Star, ChevronRight } from 'lucide-react';
 import { ImageWithFallback } from './figma/ImageWithFallback';
 
 export function AdvisorMarketplace() {

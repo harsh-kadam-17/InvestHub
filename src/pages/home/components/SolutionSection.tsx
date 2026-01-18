@@ -1,6 +1,5 @@
 import React from 'react';
-import { motion } from 'motion/react';
-import { useInView } from 'motion/react';
+import { motion, useInView } from 'framer-motion';
 import { Shield, Lock, Database, BarChart3, ArrowRight } from 'lucide-react';
 
 export function SolutionSection() {

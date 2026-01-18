@@ -9,16 +9,15 @@ import { RankingsPage } from './components/RankingsPage';
 import { ComparisonPage } from './components/ComparisonPage';
 import { DashboardPage } from './components/DashboardPage';
 import { ChatPage } from './components/ChatPage';
-import { Footer } from './components/Footer';
 import { SavedAdvisorsModal } from './components/SavedAdvisorsModal';
 import { NotificationsModal } from './components/NotificationsModal';
 import { ProfileModal } from './components/ProfileModal';
 import { SettingsModal } from './components/SettingsModal';
 import { advisors } from './data/advisors';
 import { mockTradeSignals } from './data/tradeSignals';
-import type { Advisor, Filters, Subscription, TradeSignal } from './types';
+import type { Filters, Subscription } from './types';
 
-export default function App() {
+export default function InvestorPage() {
   const [currentPage, setCurrentPage] = useState<'dashboard' | 'advisors' | 'rankings' | 'chat' | 'compare' | 'profile'>('advisors');
   const [searchQuery, setSearchQuery] = useState('');
   const [sortBy, setSortBy] = useState('ranking');
@@ -37,9 +36,8 @@ export default function App() {
   const [savedAdvisors, setSavedAdvisors] = useState<string[]>([]);
   const [followedAdvisors, setFollowedAdvisors] = useState<string[]>([]);
   const [subscriptions, setSubscriptions] = useState<Subscription[]>([]);
-  const [trades, setTrades] = useState<TradeSignal[]>(mockTradeSignals);
+  const [trades, setTrades] = useState(mockTradeSignals);
   const [viewingProfile, setViewingProfile] = useState<string | null>(null);
-  const [showMobileFilters, setShowMobileFilters] = useState(false);
   const [viewedChats, setViewedChats] = useState<string[]>([]);
   const [showSavedModal, setShowSavedModal] = useState(false);
   const [showNotificationsModal, setShowNotificationsModal] = useState(false);
@@ -353,6 +351,7 @@ export default function App() {
   };
 
   return (
+    
     <div className="h-screen flex flex-col bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 overflow-hidden select-none">
       <Toaster position="top-right" theme="dark" duration={2000} closeButton />
       
@@ -361,7 +360,7 @@ export default function App() {
         onNavigate={handleNavigate}
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
-        onOpenFilters={() => setShowMobileFilters(true)}
+        onOpenFilters={() => {}}
         savedCount={savedAdvisors.length}
         unreadChats={unreadChatsCount}
         onClearFilters={handleClearFilters}
@@ -423,6 +422,7 @@ export default function App() {
         isOpen={showSettingsModal}
         onClose={() => setShowSettingsModal(false)}
       />
+
     </div>
   );
 }

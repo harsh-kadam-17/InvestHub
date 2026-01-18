@@ -1,6 +1,5 @@
 import React from 'react';
-import { motion } from 'motion/react';
-import { useInView } from 'motion/react';
+import { motion, useInView } from 'framer-motion';
 import { Shield, Send, Lock, Calculator, MousePointer } from 'lucide-react';
 
 export function HowItWorksSection() {

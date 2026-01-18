@@ -6,7 +6,7 @@ interface TopNavProps {
   onNavigate: (page: 'dashboard' | 'advisors' | 'rankings' | 'chat' | 'compare' | 'profile') => void;
   searchQuery: string;
   onSearchChange: (query: string) => void;
-  onOpenFilters: () => void;
+  onOpenFilters?: () => void;
   savedCount: number;
   unreadChats?: number;
   onClearFilters?: () => void;

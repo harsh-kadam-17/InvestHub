@@ -1,6 +1,5 @@
 import React from 'react';
-import { motion } from 'motion/react';
-import { useInView } from 'motion/react';
+import { motion, useInView } from 'framer-motion';
 import { X, AlertTriangle, Edit, Eye } from 'lucide-react';
 
 export function ProblemSection() {

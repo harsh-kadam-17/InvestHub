@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 import { Shield, Lock, TrendingUp, ChevronRight } from 'lucide-react';
 
 export function Hero() {
